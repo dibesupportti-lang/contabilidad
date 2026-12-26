@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" type="image/svg+xml" href="/contabilidad/favicon.svg" />
+    <title>Contabilidad Personal</title>
+    <script>
+      (function () {
+        try {
+          var guardado = localStorage.getItem('app-contable-tema');
+          var modo = guardado === 'claro' || guardado === 'oscuro' || guardado === 'sistema' ? guardado : 'sistema';
+          var oscuro = modo === 'oscuro' || (modo === 'sistema' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (oscuro) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/contabilidad/assets/index-PKmksnGW.js"></script>
+    <link rel="stylesheet" crossorigin href="/contabilidad/assets/index-D48Rs07p.css">
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="root"></div>
+  </body>
+</html>
